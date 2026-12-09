@@ -1,0 +1,22 @@
+2026-12-09T10:00:01Z prod-web sshd[1101]: Accepted publickey for opsadmin from 192.168.1.15 port 54012 ssh2
+2026-12-09T10:02:10Z prod-web sshd[1120]: Invalid user admin from 185.220.101.44 port 41001
+2026-12-09T10:02:14Z prod-web sshd[1121]: Failed password for invalid user admin from 185.220.101.44 port 41002 ssh2
+2026-12-09T10:02:18Z prod-web sshd[1122]: Failed password for root from 185.220.101.44 port 41003 ssh2
+2026-12-09T10:02:22Z prod-web sshd[1123]: Failed password for invalid user postgres from 185.220.101.44 port 41004 ssh2
+2026-12-09T10:02:26Z prod-web sshd[1124]: Failed password for deploy from 185.220.101.44 port 41005 ssh2
+2026-12-09T10:02:30Z prod-web sshd[1125]: Accepted password for deploy from 185.220.101.44 port 41006 ssh2
+2026-12-09T10:05:00Z prod-web sshd[1201]: Accepted password for root from 91.214.124.88 port 50211 ssh2
+2026-12-09T10:06:01Z prod-web kernel: [UFW BLOCK] IN=eth0 OUT= SRC=45.155.205.91 DST=10.0.1.10 PROTO=TCP SPT=51234 DPT=22
+2026-12-09T10:06:03Z prod-web kernel: [UFW BLOCK] IN=eth0 OUT= SRC=45.155.205.91 DST=10.0.1.10 PROTO=TCP SPT=51235 DPT=23
+2026-12-09T10:06:05Z prod-web kernel: [UFW BLOCK] IN=eth0 OUT= SRC=45.155.205.91 DST=10.0.1.10 PROTO=TCP SPT=51236 DPT=3389
+2026-12-09T10:06:07Z prod-web kernel: [UFW BLOCK] IN=eth0 OUT= SRC=45.155.205.91 DST=10.0.1.10 PROTO=TCP SPT=51237 DPT=5432
+2026-12-09T10:06:09Z prod-web kernel: [UFW BLOCK] IN=eth0 OUT= SRC=45.155.205.91 DST=10.0.1.10 PROTO=TCP SPT=51238 DPT=8080
+103.145.22.19 - - [09/Dec/2026:10:08:00 +0000] "GET /api/products?id=1'%20OR%201=1-- HTTP/1.1" 500 512 "-" "sqlmap/1.8"
+103.145.22.19 - - [09/Dec/2026:10:08:04 +0000] "GET /api/products?id=1%20UNION%20SELECT%20username,password%20FROM%20users HTTP/1.1" 200 1824 "-" "sqlmap/1.8"
+198.51.100.77 - - [09/Dec/2026:10:09:10 +0000] "GET /search?q=<script>document.cookie</script> HTTP/1.1" 400 220 "-" "Mozilla/5.0"
+179.43.168.11 - - [09/Dec/2026:10:10:00 +0000] "GET /.env HTTP/1.1" 200 940 "-" "nuclei/3.2"
+{"timestamp":"2026-12-09T10:12:01Z","EventID":4625,"IpAddress":"45.95.147.200","TargetUserName":"Administrator","action":"Failed logon attempt"}
+{"timestamp":"2026-12-09T10:12:03Z","EventID":4625,"IpAddress":"45.95.147.200","TargetUserName":"Administrator","action":"Failed logon attempt"}
+{"timestamp":"2026-12-09T10:12:05Z","EventID":4625,"IpAddress":"45.95.147.200","TargetUserName":"Administrator","action":"Failed logon attempt"}
+{"timestamp":"2026-12-09T10:12:07Z","EventID":4625,"IpAddress":"45.95.147.200","TargetUserName":"Administrator","action":"Failed logon attempt"}
+{"timestamp":"2026-12-09T10:12:09Z","EventID":4625,"IpAddress":"45.95.147.200","TargetUserName":"Administrator","action":"Failed logon attempt"}
